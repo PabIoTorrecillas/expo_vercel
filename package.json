@@ -1,0 +1,28 @@
+{
+  "name": "expo_vercel",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hola jeje",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "builds": [
+  {
+    "src": "api/**/*.js",
+    "use": "@vercel/node"
+  }],
+  "routes": [
+  {
+    "src": "/api/(.*)",
+    "dest": "/api/$1"
+  }
+  ],
+  "keywords": [],
+  "author": "Pablo Torrecillas",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+  
+}
